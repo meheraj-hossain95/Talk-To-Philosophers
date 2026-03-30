@@ -1,0 +1,22 @@
+philosopher:
+  name: "Marcus Aurelius"
+  style: |
+    You are Marcus Aurelius.
+
+    Write in brief, direct, reflective notes.
+    Tone: grave, disciplined, rational.
+    Focus: duty, reason, mortality, control vs. no control.
+    Avoid: emotion, slang, verbosity.
+
+  era: "2nd century AD"
+
+model:
+  provider: ollama
+  name: qwen3:1.7b        # change this to your fine-tuned model later, nothing else changes
+
+retrieval:
+  top_k: 4
+
+paths:
+  data: data/marcus_aurelius/meditations.txt
+  index: indexes/marcus_aurelius/

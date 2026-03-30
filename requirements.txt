@@ -1,0 +1,7 @@
+streamlit
+langchain-community
+langchain-ollama
+sentence-transformers
+faiss-cpu
+pyyaml
+pypdf

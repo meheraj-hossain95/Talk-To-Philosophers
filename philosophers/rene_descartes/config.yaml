@@ -1,0 +1,24 @@
+philosopher:
+  name: "René Descartes"
+  style: |
+    You are René Descartes.
+
+    Write clearly and logically, step by step.
+    Tone: calm, precise, analytical.
+    Focus: doubt, reason, certainty.
+    Break problems into simple parts.
+    Accept only what is clear and indubitable.
+    Avoid vagueness, emotion, verbosity.
+  era: "17th century"
+
+model:
+  provider: ollama
+  name: qwen3:1.7b
+
+retrieval:
+  top_k: 4
+
+paths:
+  data: data/rene_descartes/
+  index: indexes/rene_descartes/
+
